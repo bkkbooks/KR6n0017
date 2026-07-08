@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6n0017/t/v1/juan/21
+seq: 21
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 論第二卷本文抄十一目次境唯識段大海同變伐用樹木聖應變穢定通段若第八識不起下通異地遠境聞謂比量二乘異生所變實用生因闕故西明定果色通力由前唯起於塵住一毛端二變段緣根塵等初禪器等
+  hash: sha256:39a18fe08ba415f20bdd6b2361e1a80bfc21abe549db09ea8e1a3b00b404b7ab
+  markers:
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6n0017_T_020-0488b23.h.20}
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6n0017_T_021-0495b17.h.21, level: 2, head_text: 論第二卷本文抄十一目次}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6n0017_T_021-0495b17.h.21}
+metadata:
+  title: 成唯識論本文抄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6n0017.xml
+hash: sha256:f8eae0b4605ca9aa729e278a0907b1bd3729f0f3003af20f951de09abe82b587

@@ -1,0 +1,41 @@
+canonical_identifier: bkk:krp/KR6n0017/bkk/v1/markers/65
+seq: 65
+markers:
+  front: []
+  body:
+  - {type: line-break, offset: 0, content: '', id: T_0676a04}
+  - {type: paragraph-break, offset: 0, content: '', id: KR6n0017_T_064-0669c03.p.64_end, role: close}
+  - {type: line-break, offset: 0, content: '', id: T_0676a05}
+  - {type: paragraph-break, offset: 12, content: '', id: KR6n0017_T_065-0676a06.p.65, role: open}
+  - {type: 'tls:seg', offset: 12, content: '', id: KR6n0017_T_065-0676a06.s1}
+  - {type: line-break, offset: 12, content: '', id: T_0676a06}
+  - {type: line-break, offset: 12, content: '', id: T_0676a07}
+  - {type: indent, offset: 12, content: 　, id: ''}
+  - {type: indent, offset: 12, content: 　, id: ''}
+  - {type: substitution, offset: 13, original: 縁, replacement: 緣, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19870}}
+  - {type: substitution, offset: 14, original: 縁, replacement: 緣, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19870}}
+  - {type: line-break, offset: 16, content: '', id: T_0676a08}
+  - {type: substitution, offset: 19, original: 縁, replacement: 緣, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19870}}
+  - {type: substitution, offset: 20, original: 縁, replacement: 緣, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19870}}
+  - {type: line-break, offset: 21, content: '', id: T_0676a09}
+  - {type: substitution, offset: 22, original: 縁, replacement: 緣, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19870}}
+  - {type: substitution, offset: 23, original: 縁, replacement: 緣, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19870}}
+  - {type: substitution, offset: 26, original: 縁, replacement: 緣, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19870}}
+  - {type: line-break, offset: 27, content: '', id: T_0676a10}
+  - {type: line-break, offset: 31, content: '', id: T_0676a11}
+  - {type: line-break, offset: 35, content: '', id: T_0676a12}
+  - {type: line-break, offset: 39, content: '', id: T_0676a13}
+  - {type: indent, offset: 39, content: 　, id: ''}
+  - {type: indent, offset: 39, content: 　, id: ''}
+  - {type: substitution, offset: 39, original: 増, replacement: 增, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20766}}
+  - {type: substitution, offset: 41, original: 縁, replacement: 緣, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19870}}
+  - {type: line-break, offset: 43, content: '', id: T_0676a14}
+  - {type: line-break, offset: 48, content: '', id: T_0676a15}
+  - {type: line-break, offset: 54, content: '', id: T_0676a16}
+  - {type: line-break, offset: 58, content: '', id: T_0676a17}
+  - {type: line-break, offset: 65, content: '', id: T_0676a18}
+  - {type: line-break, offset: 73, content: '', id: T_0676a19}
+  - {type: indent, offset: 73, content: 　, id: ''}
+  - {type: indent, offset: 73, content: 　, id: ''}
+  back: []
+hash: sha256:332007e8608307d2502600d85065a15d9cba96441b95f365d5b4614dce9be15e

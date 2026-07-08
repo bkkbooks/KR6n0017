@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6n0017/t/v1/juan/87
+seq: 87
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 論第十卷本文抄四十四目次品智段圓鏡智名衆生平等雖獨法空轉識得智能熏勝種諸處境識成事非眞或二倶説事智間斷究竟段親光等言本説雖略簡他受用
+  hash: sha256:6c6b5e9816c3711caee65d7fa39631db84492ab5473ac02d2f59ef1c051fb997
+  markers:
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6n0017_T_086-0761a18.h.86}
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6n0017_T_087-0769b04.h.87, level: 2, head_text: 論第十卷本文抄四十四目次}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6n0017_T_087-0769b04.h.87}
+metadata:
+  title: 成唯識論本文抄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6n0017.xml
+hash: sha256:271bdc221ec51c79f3b0f33d47a03f2ada3123d2818ac62ee14f03ec90419491

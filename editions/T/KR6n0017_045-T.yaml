@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6n0017/t/v1/juan/45
+seq: 45
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 論第六卷本文抄二十三目次善段非自性善約入佛法對法論實有信方方我法二執假實三念住亦爾不害假實義別段異覺爲體行相對治餘七不定未決定信二望餘信等若作此解二苦根雖名無漏不善業自性斷若爾意喜樂捨
+  hash: sha256:9d030e9320ccf4ac7e4a6555a0dc6530db2347aff4bedddd66f73b1a2a8d8581
+  markers:
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6n0017_T_044-0588a16.h.44}
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6n0017_T_045-0595a02.h.45, level: 2, head_text: 論第六卷本文抄二十三目次}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6n0017_T_045-0595a02.h.45}
+metadata:
+  title: 成唯識論本文抄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6n0017.xml
+hash: sha256:a81837605227421e9bc7de0bc016592f8818335451e6f5a958e8be92fa3dc6bf

@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6n0017/t/v1/juan/57
+seq: 57
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 論第七卷本文抄二十九目次滅定段即部行中超多等至依非想種滅定初起同後記未必為正寂靜解脫定體付勝進道漏無漏不還潤生然三等持範憲僧正御本上貪不定雖無寫本追書入之畢
+  hash: sha256:ef7063b1d57186064606db5016312a13cca1dc66d7de6e3439f5dea25b7deaab
+  markers:
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6n0017_T_056-0635b19.h.56}
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6n0017_T_057-0640c20.h.57, level: 2, head_text: 論第七卷本文抄二十九目次}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6n0017_T_057-0640c20.h.57}
+metadata:
+  title: 成唯識論本文抄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6n0017.xml
+hash: sha256:9bcdc76e30e53bacad68c60872aa4391093328c80fea57f681d4af966d1bbe7f

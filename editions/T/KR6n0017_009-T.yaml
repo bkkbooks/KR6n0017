@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6n0017/t/v1/juan/9
+seq: 9
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 論第一卷本文抄五目次三類境段極微縁本質然性種等上地散眼識縁下地色等歟種通情本非黄見黄第七相分名異熟歟八本餘末熏生成子如五識縁自界五塵必變上器要集意第六識縁他界根等時相分熏種子歟總標殘段變似我法心變似我相破我段我所執我量數論思我實是法執又既不可説又諸我見倶生分別段其實亦有妄想斷故獨覺心數定障種子
+  hash: sha256:c0783fc2cf5e642d9236cd2e9d601835bb2198a8e4e668e569d76ce3ca1c23f7
+  markers:
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6n0017_T_008-0436c22.h.8}
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6n0017_T_009-0442b22.h.9, level: 2, head_text: 論第一卷本文抄五目次}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6n0017_T_009-0442b22.h.9}
+metadata:
+  title: 成唯識論本文抄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6n0017.xml
+hash: sha256:2940a4c4d1f37f84d1cd2c02b84337d26b8036a95417aaf91fa3a5ee0499677b

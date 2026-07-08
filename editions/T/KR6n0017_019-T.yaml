@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6n0017/t/v1/juan/19
+seq: 19
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 論第二卷本文抄十目次具義多少段有宗一念此即勝軍轉生師倶有因取四無記同別所熏四義段眞如受熏所縁行相門妄執習氣四分義段宿命智縁曾受歟四分建立量雖縁眞如
+  hash: sha256:15cae469e6c42be619951ef54687a042d77983b1b49b37483b70b487e0a69696
+  markers:
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6n0017_T_018-0479c13.h.18}
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6n0017_T_019-0488b05.h.19, level: 2, head_text: 論第二卷本文抄十目次}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6n0017_T_019-0488b05.h.19}
+metadata:
+  title: 成唯識論本文抄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6n0017.xml
+hash: sha256:85e0d5e1ddd6630220a92be0f73d5cb1c95c64fc90a7d757f5f4babac1dd0c53

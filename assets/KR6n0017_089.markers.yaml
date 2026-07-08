@@ -1,0 +1,31 @@
+canonical_identifier: bkk:krp/KR6n0017/bkk/v1/markers/89
+seq: 89
+markers:
+  front: []
+  body:
+  - {type: line-break, offset: 0, content: '', id: T_0782c10}
+  - {type: line-break, offset: 0, content: '', id: T_0782c11}
+  - {type: paragraph-break, offset: 0, content: '', id: KR6n0017_T_088-0769b23.p.88_end, role: close}
+  - {type: line-break, offset: 0, content: '', id: T_0782c12}
+  - {type: paragraph-break, offset: 12, content: '', id: KR6n0017_T_089-0782c13.p.89, role: open}
+  - {type: 'tls:seg', offset: 12, content: '', id: KR6n0017_T_089-0782c13.s1}
+  - {type: line-break, offset: 12, content: '', id: T_0782c13}
+  - {type: line-break, offset: 12, content: '', id: T_0782c14}
+  - {type: indent, offset: 12, content: 　, id: ''}
+  - {type: indent, offset: 12, content: 　, id: ''}
+  - {type: line-break, offset: 15, content: '', id: T_0782c15}
+  - {type: line-break, offset: 19, content: '', id: T_0782c16}
+  - {type: line-break, offset: 24, content: '', id: T_0782c17}
+  - {type: line-break, offset: 28, content: '', id: T_0782c18}
+  - {type: line-break, offset: 32, content: '', id: T_0782c19}
+  - {type: line-break, offset: 36, content: '', id: T_0782c20}
+  - {type: line-break, offset: 40, content: '', id: T_0782c21}
+  - {type: line-break, offset: 45, content: '', id: T_0782c22}
+  - {type: substitution, offset: 48, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19875}}
+  - {type: line-break, offset: 49, content: '', id: T_0782c23}
+  - {type: line-break, offset: 53, content: '', id: T_0782c24}
+  - {type: line-break, offset: 57, content: '', id: T_0782c25}
+  - {type: substitution, offset: 59, original: 繋, replacement: 繫, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20805}}
+  - {type: line-break, offset: 61, content: '', id: T_0782c26}
+  back: []
+hash: sha256:ff0cb1e4c6882dec6eb652beae128c957a7e43b457d60e3d5c39e577678fbfb1

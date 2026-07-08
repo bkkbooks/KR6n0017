@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6n0017/t/v1/juan/47
+seq: 47
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 論第六卷本文抄二十四目次六煩惱段貪無漏緣通含五見雖知極劣疑唯迷理還望於蘊故六十劫不逾八十非等至唯尋伺起命者即身二方亦即亦離無想天宿住正義唯是二方不爾如何
+  hash: sha256:ac0347f8f12ff5ab3196ace394ad1308161f5df6a6418e6978d851f6e013c519
+  markers:
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6n0017_T_046-0595a13.h.46}
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6n0017_T_047-0602b04.h.47, level: 2, head_text: 論第六卷本文抄二十四目次}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6n0017_T_047-0602b04.h.47}
+metadata:
+  title: 成唯識論本文抄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6n0017.xml
+hash: sha256:83fcb7aae588597351194bc786e27968eeb9b56ec478a16f8a78cb71e542c10d

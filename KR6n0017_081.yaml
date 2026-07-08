@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6n0017/t/v1/juan/81
+seq: 81
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 論第十卷本文抄四十一目次二障伏斷段上體性寬狹此據異生尚起貪嗔彼誤犯愚故起煩惱唯現閏生伏煩惱時不復現行三乘將得然入地已許依五地付不還亦爾又取前解唯有利根聖後超一超前三果
+  hash: sha256:1dabed1650daaefb49b8e86aabf94548d40c2c7159169e3d8b45808f0d79f10d
+  markers:
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6n0017_T_080-0735a09.h.80}
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6n0017_T_081-0744b07.h.81, level: 2, head_text: 論第十卷本文抄四十一目次}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6n0017_T_081-0744b07.h.81}
+metadata:
+  title: 成唯識論本文抄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6n0017.xml
+hash: sha256:8118b80a375b98c98822b600253120c26215084b912ef7c183370dabc8b3470f

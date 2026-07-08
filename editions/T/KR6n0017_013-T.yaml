@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6n0017/t/v1/juan/13
+seq: 13
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 論第二卷本文抄七目次有爲相段有爲相量去來二世量滅相在過去名句文段非實詮言量現同處故名等直依聲立歟定道二戒立思種上別生名等量名詮自性他方佛土量舍利弗尊者可名第六住菩薩耶無爲段現所知法眞如無爲體性一多有漏一識因眞如無爲假實體義知不知煩惱要唯
+  hash: sha256:8d208a32c623cae0b15de9e62b3c5180e6ef06f57758f0b92e1b1329a8227ba3
+  markers:
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6n0017_T_012-0453b22.h.12}
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6n0017_T_013-0462a06.h.13, level: 2, head_text: 論第二卷本文抄七目次}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6n0017_T_013-0462a06.h.13}
+metadata:
+  title: 成唯識論本文抄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6n0017.xml
+hash: sha256:01fe10db8d2316144bcb0a84aa511beef0cca96b5fe6ddfce5757c0e9aa82211

@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6n0017/t/v1/juan/35
+seq: 35
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 論第四卷本文抄十八目次開導依段前三無記開導依第二師世親染汚意色法等無間依縁同故據執爲我第二能變所縁段但縁藏識佛果心王又前二見相應門段以妄念惠事亦有疑不定隨惑八遍染證文
+  hash: sha256:8cb63199f5ec6ccaef9c8e6201f2a56ad8415c8f1f7b9df74239ecfe87a2cd69
+  markers:
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6n0017_T_034-0548a02.h.34}
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6n0017_T_035-0556a05.h.35, level: 2, head_text: 論第四卷本文抄十八目次}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6n0017_T_035-0556a05.h.35}
+metadata:
+  title: 成唯識論本文抄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6n0017.xml
+hash: sha256:96b4dc9ec5007a19e5656248230c9be4fbe0cdec432b3697e8b7f611e8f227ed

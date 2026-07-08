@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6n0017/t/v1/juan/71
+seq: 71
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 論第八卷本文抄三十六目次十二有支下如下無明又據不善復依迷外生引同時定世破邪既云令感豈以無漏雜彼煩惱皆體非漏愛取因緣
+  hash: sha256:51b910e9f8ba9a5096d19988238f6e4cd9b17e55bfd6b5408e00c44d31b663d1
+  markers:
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6n0017_T_070-0694b13.h.70}
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6n0017_T_071-0701c26.h.71, level: 2, head_text: 論第八卷本文抄三十六目次}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6n0017_T_071-0701c26.h.71}
+metadata:
+  title: 成唯識論本文抄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6n0017.xml
+hash: sha256:029b651079c60e5b05d738b9efde86ed39e52ecf5da223ad27b501c1075fad83

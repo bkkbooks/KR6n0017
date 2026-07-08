@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6n0017/t/v1/juan/17
+seq: 17
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 論第二卷本文抄九目次新熏本有段五種姓別真如所緣緣轉識賴耶自類相生若唯始起小乘可爾
+  hash: sha256:aed2e833b922e81a23f616e2ddb6c474a957f031730011de20a886d4872ac5f6
+  markers:
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6n0017_T_016-0472b07.h.16}
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6n0017_T_017-0479c02.h.17, level: 2, head_text: 論第二卷本文抄九目次}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6n0017_T_017-0479c02.h.17}
+metadata:
+  title: 成唯識論本文抄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6n0017.xml
+hash: sha256:db1199d891400a92030a9e0b37e97f57da3527e191279ec0c4643c0ee2f44cec

@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6n0017/t/v1/juan/53
+seq: 53
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 論第七卷本文抄二十七目次不定段下顯由彼起此據多分惡作非染非是尋故準知此俱正思惟體必假尋伺
+  hash: sha256:fb4000fed91523480f846ae5e0bd8cfa455534efe3f723bad6953aceffc9bdfc
+  markers:
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6n0017_T_052-0619c13.h.52}
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6n0017_T_053-0628b02.h.53, level: 2, head_text: 論第七卷本文抄二十七目次}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6n0017_T_053-0628b02.h.53}
+metadata:
+  title: 成唯識論本文抄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6n0017.xml
+hash: sha256:7d46332cfcf2fcbf2af8665972aeec0d56b160ef600db206eae5eef4689c8273

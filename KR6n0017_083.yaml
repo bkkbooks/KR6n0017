@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6n0017/t/v1/juan/83
+seq: 83
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 論第十卷本文抄四十二目次二障伏斷段下經於百劫此通本來得沙門果若至上忍是名第三取捨任情或未得果無學回心餘若逢佛四道段望前勝進或六行得但作非想
+  hash: sha256:bce31e6d0e50f6ae0c2a3f81b7af28b5f85907c614c015a1e9de5723057bf0f7
+  markers:
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6n0017_T_082-0744c02.h.82}
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6n0017_T_083-0753a23.h.83, level: 2, head_text: 論第十卷本文抄四十二目次}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6n0017_T_083-0753a23.h.83}
+metadata:
+  title: 成唯識論本文抄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6n0017.xml
+hash: sha256:4e9145f25b1906cca2870126a3eabebad762aeb51e04aed487c16df1b69aee10

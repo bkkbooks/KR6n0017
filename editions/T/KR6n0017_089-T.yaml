@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6n0017/t/v1/juan/89
+seq: 89
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 論第十卷本文抄四十五目次三身段三身成道攝論自性身弟子一意意業非身依法性土諸根相好見者居穢土然由本爲初地以往葉即三千一佛繋屬如螺髻梵王
+  hash: sha256:0a7be12e1017fa24277583ab64553b1316c728a57a25885587673ffc7ee21641
+  markers:
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6n0017_T_088-0769b22.h.88}
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6n0017_T_089-0782c12.h.89, level: 2, head_text: 論第十卷本文抄四十五目次}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6n0017_T_089-0782c12.h.89}
+metadata:
+  title: 成唯識論本文抄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6n0017.xml
+hash: sha256:2e610b1d929506ad9efcb9bb5fd6e76f76b92e2c79713a91e7a6bf085acba509

@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6n0017/t/v1/juan/43
+seq: 43
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 論第五卷本文抄二十二目次第三能變心所相應門并受倶門衆多別相學法有支離生喜樂第三禪見惑憂通無記三根中可有憂根歟雜受處異熟樂遍行別境段作意遍行證文正因等相所縁事不問體境類境率爾等流五識皆有作事智
+  hash: sha256:d1a0e5a1e744c34bf869f3d65d2afdd06faebde361b7d033acb0148c08bc5865
+  markers:
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6n0017_T_042-0580a17.h.42}
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6n0017_T_043-0587c26.h.43, level: 2, head_text: 論第五卷本文抄二十二目次}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6n0017_T_043-0587c26.h.43}
+metadata:
+  title: 成唯識論本文抄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6n0017.xml
+hash: sha256:d0d0551f497dca5e16a32d22b0636350874272478d89426d5a912d6a4ca84915

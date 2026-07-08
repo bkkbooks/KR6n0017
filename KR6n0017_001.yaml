@@ -1,0 +1,19 @@
+canonical_identifier: bkk:krp/KR6n0017/t/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 論第一卷本文抄一目次辨教時段宗家意立幾時教耶證果回心互執有空如來為除爰引六經深蜜三時深蜜經説唯識文何華嚴唯識文何般若唯識一經亘三時歟唯頓唯漸花嚴頓漸華嚴法花舍利弗同歟三獸渡水初對外道瑜伽釋論三時雪山部五事龍猛皆空法輪目性體輪非輪事了不了別起斷道普為乘教約理説一提謂經可有二乘聖果之者耶一音教要集半滿教此則唯法又復設爾為定性人頓漸半滿二教誰人所立耶
+  hash: sha256:64157c0903c44d0c6bc40483e8e3d4a5e62e891195b7e9739d2758cc90677ccd
+  markers:
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6n0017_T_001-0403a03.h.1, level: 2, head_text: 論第一卷本文抄一目次}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6n0017_T_001-0403a03.h.1}
+metadata:
+  title: 成唯識論本文抄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6n0017.xml
+hash: sha256:8644f8fe1619d66ac0fcaef1d2996778e0b46440e102bf0a184d859debf42bd7

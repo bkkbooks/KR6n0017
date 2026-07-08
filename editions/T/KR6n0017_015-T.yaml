@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6n0017/t/v1/juan/15
+seq: 15
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 論第二卷本文抄八目次法執段我唯總執大乘無超地相應不相應猛赤段故今但難雖作青解三能變段異熟能變佛此亦縁不麁了故初能變段能藏所藏攝論因相因相廣釋段因相頼耶業種從余相分
+  hash: sha256:86fef30de7085260e427ced2ec578b9ae22be4bae28ca8c76acdb114d8db988c
+  markers:
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6n0017_T_014-0462b02.h.14}
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6n0017_T_015-0472a15.h.15, level: 2, head_text: 論第二卷本文抄八目次}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6n0017_T_015-0472a15.h.15}
+metadata:
+  title: 成唯識論本文抄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6n0017.xml
+hash: sha256:955612abdc67bc908d4667dd6a2ce3f89dc9f9c06b7d5de73440e5800ffe355e

@@ -1,0 +1,42 @@
+canonical_identifier: bkk:krp/KR6n0017/T/v1/markers/15
+seq: 15
+markers:
+  front: []
+  body:
+  - {type: line-break, offset: 0, content: '', id: T_0472a13}
+  - {type: line-break, offset: 0, content: '', id: T_0472a14}
+  - {type: paragraph-break, offset: 0, content: '', id: KR6n0017_T_014-0462b03.p.14_end, role: close}
+  - {type: line-break, offset: 0, content: '', id: T_0472a15}
+  - {type: paragraph-break, offset: 10, content: '', id: KR6n0017_T_015-0472a16.p.15, role: open}
+  - {type: 'tls:seg', offset: 10, content: '', id: KR6n0017_T_015-0472a16.s1}
+  - {type: line-break, offset: 10, content: '', id: T_0472a16}
+  - {type: line-break, offset: 10, content: '', id: T_0472a17}
+  - {type: indent, offset: 10, content: 　, id: ''}
+  - {type: indent, offset: 10, content: 　, id: ''}
+  - {type: line-break, offset: 13, content: '', id: T_0472a18}
+  - {type: line-break, offset: 17, content: '', id: T_0472a19}
+  - {type: line-break, offset: 22, content: '', id: T_0472a20}
+  - {type: line-break, offset: 27, content: '', id: T_0472a21}
+  - {type: indent, offset: 27, content: 　, id: ''}
+  - {type: indent, offset: 27, content: 　, id: ''}
+  - {type: line-break, offset: 30, content: '', id: T_0472a22}
+  - {type: line-break, offset: 34, content: '', id: T_0472a23}
+  - {type: line-break, offset: 38, content: '', id: T_0472a24}
+  - {type: indent, offset: 38, content: 　, id: ''}
+  - {type: indent, offset: 38, content: 　, id: ''}
+  - {type: line-break, offset: 42, content: '', id: T_0472a25}
+  - {type: line-break, offset: 46, content: '', id: T_0472a26}
+  - {type: line-break, offset: 50, content: '', id: T_0472a27}
+  - {type: line-break, offset: 54, content: '', id: T_0472a28}
+  - {type: indent, offset: 54, content: 　, id: ''}
+  - {type: indent, offset: 54, content: 　, id: ''}
+  - {type: line-break, offset: 58, content: '', id: T_0472a29}
+  - {type: page-break, offset: 62, content: '', id: KR6n0017_T_015-0472b01}
+  - {type: line-break, offset: 62, content: '', id: T_0472b01}
+  - {type: line-break, offset: 66, content: '', id: T_0472b02}
+  - {type: indent, offset: 66, content: 　, id: ''}
+  - {type: indent, offset: 66, content: 　, id: ''}
+  - {type: line-break, offset: 71, content: '', id: T_0472b03}
+  - {type: line-break, offset: 77, content: '', id: T_0472b04}
+  back: []
+hash: sha256:58e9141ac894caeeaccafa2d49bcf42b0f40c42f247d5b610b86a7ee09e7eb1d

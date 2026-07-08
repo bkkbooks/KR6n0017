@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6n0017/t/v1/juan/55
+seq: 55
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 論第七卷本文抄二十八目次心所決定俱生段三法起十六王所一異段許心似二現一法真俗無想天段上座部中有大衆部等中有有異熟生即能引發無想定段悲定現果時定報不定
+  hash: sha256:5b4e2621ef86646fb18981a68c03c79b13a7678316c6b766287610ffaaefe231
+  markers:
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6n0017_T_054-0628b14.h.54}
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6n0017_T_055-0635b02.h.55, level: 2, head_text: 論第七卷本文抄二十八目次}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6n0017_T_055-0635b02.h.55}
+metadata:
+  title: 成唯識論本文抄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6n0017.xml
+hash: sha256:0f0f5a6841b3757affd399017b458cbdcc4b011fcd4b671b5ed50b080a62655f

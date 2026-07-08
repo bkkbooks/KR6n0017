@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6n0017/t/v1/juan/75
+seq: 75
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 論第九卷本文抄三十八目次三無性段三性三無性前後以顯了言後二無性生言諍非破無因言勝義無若約遮詮而濫第二證得勝義非境界故無作四諦二種姓上習所成種姓位地十信本性住種姓六處殊勝用及用具
+  hash: sha256:f38cb41699896e11eddd4f903a9286dc39ef77902d65d5885210981e2f1e16cf
+  markers:
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6n0017_T_074-0708c02.h.74}
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6n0017_T_075-0715c04.h.75, level: 2, head_text: 論第九卷本文抄三十八目次}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6n0017_T_075-0715c04.h.75}
+metadata:
+  title: 成唯識論本文抄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6n0017.xml
+hash: sha256:87fd565a0525a469daf22c0ad47de723a11dd56b353c9ca5e7ff1215fc923914

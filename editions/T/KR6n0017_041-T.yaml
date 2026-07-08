@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6n0017/t/v1/juan/41
+seq: 41
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 論第五卷本文抄二十一目次第三意名不成證假必依眞第六我不成證由執我故漏隨順體第三能變段諸根互用重重現在七八攝意識歟佛果五塵新古合生方方事智現業果化三性倶轉屬能縁心
+  hash: sha256:ea83ad7f248f9717a0e7bc06c5aacd461f9ab85c23e476516b732ab8913400e3
+  markers:
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6n0017_T_040-0572c08.h.40}
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6n0017_T_041-0580a02.h.41, level: 2, head_text: 論第五卷本文抄二十一目次}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6n0017_T_041-0580a02.h.41}
+metadata:
+  title: 成唯識論本文抄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6n0017.xml
+hash: sha256:3e6f47c6ab577aa9e7fe4f49e814d03a0f51a6a7199df9dfea7a9466fe24373c

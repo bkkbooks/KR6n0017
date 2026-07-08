@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6n0017/t/v1/juan/77
+seq: 77
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 論第九卷本文抄三十九目次二種姓下仁王等學仁王梵本汝等所行非勝解行佛現八相信不退入心全知初劫所攝三祇時量付地前三十心但三無數釋迦超劫付賢劫量釋迦出世攝在一刹那資糧位二障體所知障品數法空智品量所知障嗔不善住地煩惱通五住地等煩惱資糧位可伏麁惑十力功徳自性體攝論中明四處障且第四分別障體何物耶
+  hash: sha256:2cd6c1c23a5a46f4b6ac390e15b1a9dc2b801ad4df50d7a046d242cea5f7eb72
+  markers:
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6n0017_T_076-0715c26.h.76}
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6n0017_T_077-0724c08.h.77, level: 2, head_text: 論第九卷本文抄三十九目次}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6n0017_T_077-0724c08.h.77}
+metadata:
+  title: 成唯識論本文抄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6n0017.xml
+hash: sha256:f744b242840d8139f87f1b5ed1b5f9e0090c806514b7d08078ea27718783427f

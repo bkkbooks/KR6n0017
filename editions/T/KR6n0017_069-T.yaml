@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6n0017/t/v1/juan/69
+seq: 69
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 論第八卷本文抄三十五目次四縁段即無前過此義雖勝三業段不動業法爾業種望生現果十二有支上識支體雜亂體現起報受發業無明
+  hash: sha256:c5a9de32a1aad64184c9ebebd357a994aa35822823ffa8baa0df90b5effc47c8
+  markers:
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6n0017_T_068-0684c14.h.68}
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6n0017_T_069-0694a26.h.69, level: 2, head_text: 論第八卷本文抄三十五目次}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6n0017_T_069-0694a26.h.69}
+metadata:
+  title: 成唯識論本文抄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6n0017.xml
+hash: sha256:a1e6be98a491dcb1d65b6607f0a1712cd53a66fd71b4478b4fe4c580b06185d5

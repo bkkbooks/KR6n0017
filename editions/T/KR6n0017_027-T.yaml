@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6n0017/t/v1/juan/27
+seq: 27
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 論第三卷本文抄十四目次五教段無始時來界深蜜異譯懷我見者與此稍別樂大乘者勝軍比量六方此中所無證大覺故
+  hash: sha256:c27bca06b43bf5503b031f02035996830e07ed69dfe8496a3401f9934ba67408
+  markers:
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6n0017_T_026-0512a19.h.26}
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6n0017_T_027-0519b11.h.27, level: 2, head_text: 論第三卷本文抄十四目次}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6n0017_T_027-0519b11.h.27}
+metadata:
+  title: 成唯識論本文抄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6n0017.xml
+hash: sha256:2e8723e76af671c9c493d9c77dd027cda622256b5fd2f341bc0fdda255e99509

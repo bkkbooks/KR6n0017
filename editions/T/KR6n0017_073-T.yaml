@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6n0017/t/v1/juan/73
+seq: 73
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 論第八卷本文抄三十七目次二種生死段漸悟悲増乃是實身不執菩提延壽法者別盡別生三性義段意及意識准彼本計無漏心執仍非相分簡自共相幻事喩流轉眞如三解脱門
+  hash: sha256:7f8a43350a2fb01e1b1c3b166f24defc74b87851ed4d06fc63650b30c04777f0
+  markers:
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6n0017_T_072-0702a12.h.72}
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6n0017_T_073-0708b12.h.73, level: 2, head_text: 論第八卷本文抄三十七目次}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6n0017_T_073-0708b12.h.73}
+metadata:
+  title: 成唯識論本文抄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6n0017.xml
+hash: sha256:0081fc794aae1ee6b5deacdbb80479a55ceb9d679f46a196895b655232b5889e

@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6n0017/t/v1/juan/59
+seq: 59
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 論第七卷本文抄三十目次九難義段三界唯心轉換本質餘識識故一法中道世事乖宗難此唯識性五同緣境色處影像顯揚説遍計所起色歟唯識比量私書入畢鏡中影像私書入之畢
+  hash: sha256:934f34c0d4b4bad29bbcc300d38ede05e9511257368ed233fc2ff6d04e084135
+  markers:
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6n0017_T_058-0641a07.h.58}
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6n0017_T_059-0649a22.h.59, level: 2, head_text: 論第七卷本文抄三十目次}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6n0017_T_059-0649a22.h.59}
+metadata:
+  title: 成唯識論本文抄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6n0017.xml
+hash: sha256:b549c262ee31c81c9662ec780a98d1daa2f74c178b945e5a022dce57e2f73ca6

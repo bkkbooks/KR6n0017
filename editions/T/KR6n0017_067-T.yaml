@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6n0017/t/v1/juan/67
+seq: 67
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 論第八卷本文抄三十四目次十五依處親者即近聖言量觀待因遠望當現若約能引望初自果引發因滅法待因尋伺地生起因三性眞如疏中脱略太寛太狹但是士用依處清淨相違因
+  hash: sha256:4928a9c6115bc43c9ae7d5caad8d2b046d93dd28ab4ef0e105e1fb650b546d52
+  markers:
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6n0017_T_066-0676a22.h.66}
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6n0017_T_067-0684b24.h.67, level: 2, head_text: 論第八卷本文抄三十四目次}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6n0017_T_067-0684b24.h.67}
+metadata:
+  title: 成唯識論本文抄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6n0017.xml
+hash: sha256:6308f05aa8c79737cec2b3a67a34911d2fbaa51c050b6028efb808e3fa9fa939

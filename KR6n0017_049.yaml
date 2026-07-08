@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6n0017/t/v1/juan/49
+seq: 49
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 論第六卷本文抄二十五目次十煩惱段學現觀者與身邪見又今疏斷故起應善約利鈍別有事無事三方隨煩惱段無漏緣惑不緣上界小諦多諦
+  hash: sha256:3b35eac1edea96d06ed4c8daa62d79a5cb44f7153b67ebcfbd0a9c75a956087c
+  markers:
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6n0017_T_048-0602b14.h.48}
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6n0017_T_049-0611b24.h.49, level: 2, head_text: 論第六卷本文抄二十五目次}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6n0017_T_049-0611b24.h.49}
+metadata:
+  title: 成唯識論本文抄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6n0017.xml
+hash: sha256:7d05eab16d5f2fca134ca59718cebe36ba57c449c4dd66799a4c6fc10fbbff6f

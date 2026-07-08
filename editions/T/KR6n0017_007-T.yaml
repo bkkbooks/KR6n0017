@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6n0017/t/v1/juan/7
+seq: 7
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 論第一卷本文抄四目次造論縁起段若論顯理事安惠五識煩惱事又不知親證事等覺名事一意識計事有境無心事總標段由假説我法事第九識體事軌在有法事賢聖義段一生或半生事分品潤生事
+  hash: sha256:0987687106987d7e286f9d5aab3817e080dcb1ed665c25d295fa60f2ad0d3802
+  markers:
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6n0017_T_006-0427b21.h.6}
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6n0017_T_007-0436c04.h.7, level: 2, head_text: 論第一卷本文抄四目次}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6n0017_T_007-0436c04.h.7}
+metadata:
+  title: 成唯識論本文抄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6n0017.xml
+hash: sha256:f80828cb36586fe8d0e48b772e16aea8159a6f444af99261645f5545a6884af3

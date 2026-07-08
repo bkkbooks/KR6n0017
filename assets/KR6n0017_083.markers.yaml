@@ -1,0 +1,34 @@
+canonical_identifier: bkk:krp/KR6n0017/bkk/v1/markers/83
+seq: 83
+markers:
+  front: []
+  body:
+  - {type: line-break, offset: 0, content: '', id: T_0753a21}
+  - {type: line-break, offset: 0, content: '', id: T_0753a22}
+  - {type: paragraph-break, offset: 0, content: '', id: KR6n0017_T_082-0744c03.p.82_end, role: close}
+  - {type: line-break, offset: 0, content: '', id: T_0753a23}
+  - {type: paragraph-break, offset: 12, content: '', id: KR6n0017_T_083-0753a24.p.83, role: open}
+  - {type: 'tls:seg', offset: 12, content: '', id: KR6n0017_T_083-0753a24.s1}
+  - {type: line-break, offset: 12, content: '', id: T_0753a24}
+  - {type: line-break, offset: 12, content: '', id: T_0753a25}
+  - {type: indent, offset: 12, content: 　, id: ''}
+  - {type: indent, offset: 12, content: 　, id: ''}
+  - {type: line-break, offset: 18, content: '', id: T_0753a26}
+  - {type: line-break, offset: 22, content: '', id: T_0753a27}
+  - {type: line-break, offset: 26, content: '', id: T_0753a28}
+  - {type: line-break, offset: 30, content: '', id: T_0753a29}
+  - {type: page-break, offset: 34, content: '', id: KR6n0017_T_083-0753b01}
+  - {type: line-break, offset: 34, content: '', id: T_0753b01}
+  - {type: line-break, offset: 38, content: '', id: T_0753b02}
+  - {type: line-break, offset: 42, content: '', id: T_0753b03}
+  - {type: line-break, offset: 46, content: '', id: T_0753b04}
+  - {type: substitution, offset: 48, original: 廻, replacement: 回, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16348}}
+  - {type: line-break, offset: 50, content: '', id: T_0753b05}
+  - {type: line-break, offset: 54, content: '', id: T_0753b06}
+  - {type: indent, offset: 54, content: 　, id: ''}
+  - {type: indent, offset: 54, content: 　, id: ''}
+  - {type: line-break, offset: 57, content: '', id: T_0753b07}
+  - {type: line-break, offset: 61, content: '', id: T_0753b08}
+  - {type: line-break, offset: 65, content: '', id: T_0753b09}
+  back: []
+hash: sha256:0d3336b466a89f55baae5cc32ed5ab4b29cde6878e28bcaae89617e8bb8fc0b0

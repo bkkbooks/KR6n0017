@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6n0017/t/v1/juan/33
+seq: 33
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 論第四卷本文抄十七目次第二能變段七有漏時恆定依託衆所依種望種子無種已生俱有依段難陀五根付二種同種俱有依第二師三輪安立亦取現業據生覺受業招眼等他恆轉量許現起識據因位中望本質説
+  hash: sha256:5613a5829038f006dda5620e038c282dca2558dd7939277c3047864578ee6b16
+  markers:
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6n0017_T_032-0537c02.h.32}
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6n0017_T_033-0547c10.h.33, level: 2, head_text: 論第四卷本文抄十七目次}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6n0017_T_033-0547c10.h.33}
+metadata:
+  title: 成唯識論本文抄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6n0017.xml
+hash: sha256:8d7ac50f938274ce781291061bb822399a8dbb9fdafc811d924d8fb495aa8c6f

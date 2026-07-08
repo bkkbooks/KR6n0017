@@ -1,0 +1,35 @@
+canonical_identifier: bkk:krp/KR6n0017/bkk/v1/markers/43
+seq: 43
+markers:
+  front: []
+  body:
+  - {type: line-break, offset: 0, content: '', id: T_0587c25}
+  - {type: paragraph-break, offset: 0, content: '', id: KR6n0017_T_042-0580a18.p.42_end, role: close}
+  - {type: line-break, offset: 0, content: '', id: T_0587c26}
+  - {type: paragraph-break, offset: 12, content: '', id: KR6n0017_T_043-0587c27.p.43, role: open}
+  - {type: 'tls:seg', offset: 12, content: '', id: KR6n0017_T_043-0587c27.s1}
+  - {type: line-break, offset: 12, content: '', id: T_0587c27}
+  - {type: line-break, offset: 12, content: '', id: T_0587c28}
+  - {type: indent, offset: 12, content: 　, id: ''}
+  - {type: indent, offset: 12, content: 　, id: ''}
+  - {type: substitution, offset: 23, original: 倶, replacement: 俱, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20756}}
+  - {type: line-break, offset: 25, content: '', id: T_0587c29}
+  - {type: page-break, offset: 29, content: '', id: KR6n0017_T_043-0588a01}
+  - {type: line-break, offset: 29, content: '', id: T_0588a01}
+  - {type: line-break, offset: 33, content: '', id: T_0588a02}
+  - {type: line-break, offset: 37, content: '', id: T_0588a03}
+  - {type: line-break, offset: 42, content: '', id: T_0588a04}
+  - {type: line-break, offset: 46, content: '', id: T_0588a05}
+  - {type: line-break, offset: 54, content: '', id: T_0588a06}
+  - {type: line-break, offset: 60, content: '', id: T_0588a07}
+  - {type: indent, offset: 60, content: 　, id: ''}
+  - {type: indent, offset: 60, content: 　, id: ''}
+  - {type: line-break, offset: 65, content: '', id: T_0588a08}
+  - {type: line-break, offset: 71, content: '', id: T_0588a09}
+  - {type: line-break, offset: 75, content: '', id: T_0588a10}
+  - {type: substitution, offset: 76, original: 縁, replacement: 緣, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19870}}
+  - {type: line-break, offset: 80, content: '', id: T_0588a11}
+  - {type: line-break, offset: 84, content: '', id: T_0588a12}
+  - {type: line-break, offset: 88, content: '', id: T_0588a13}
+  back: []
+hash: sha256:f2da36540538fbc5ca0c3f9cf675b1142bbd95df2e29e1ce77987d1a4e769a23

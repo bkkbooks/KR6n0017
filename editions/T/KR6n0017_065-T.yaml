@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6n0017/t/v1/juan/65
+seq: 65
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 論第七卷本文抄三十三目次所縁縁段無法所縁縁所縁縁第二縁是帶己相非諸有情唯託心王増上縁段已知根次位前言三位等事有勝見道無色能入八根體以有頂地無漏攝三無漏根歟
+  hash: sha256:934250aaf934b49b5083642b90c79bb6369968cb40ce5a982c16f974447c6a38
+  markers:
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6n0017_T_064-0669c02.h.64}
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6n0017_T_065-0676a05.h.65, level: 2, head_text: 論第七卷本文抄三十三目次}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6n0017_T_065-0676a05.h.65}
+metadata:
+  title: 成唯識論本文抄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6n0017.xml
+hash: sha256:d59a92ad4b4f62713f51dfa06422b35c5164fda9a8c29921677e04f26a5417f0

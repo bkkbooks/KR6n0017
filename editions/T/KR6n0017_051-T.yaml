@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6n0017/t/v1/juan/51
+seq: 51
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 論第七卷本文抄二十六目次不定段上於善染等悔謂惡作滅定惠故一門轉故如餘蓋纒無明蓋歟非思惠想不深推度依於尋伺或退不退瑜伽無相故隨念攝唯除第七
+  hash: sha256:1f1e5f6e30ddab6d00e165d45f9c0755d3bd2a8dd2dcb5e649d852e9ab1841a8
+  markers:
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6n0017_T_050-0611c09.h.50}
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6n0017_T_051-0619b23.h.51, level: 2, head_text: 論第七卷本文抄二十六目次}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6n0017_T_051-0619b23.h.51}
+metadata:
+  title: 成唯識論本文抄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6n0017.xml
+hash: sha256:c1168c9e66e42fb2fbdc1ceaed4a74fac12f94c2ba4cb2da5ba6354e9a4fc881

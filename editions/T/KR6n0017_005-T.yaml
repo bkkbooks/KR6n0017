@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6n0017/t/v1/juan/5
+seq: 5
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 論第一卷本文抄三目次教體段無性教體護法教體攝妄歸眞攝相歸識攝義歸名摧功歸本相違釋歸敬段此論所依亦僧寶攝歸命大智海是偏取語業多縁諦理此依實身初果雖除
+  hash: sha256:0867db39c4add896d7908f21b5e0eac948fb2730fb92013ff57cfac5dd1ac405
+  markers:
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6n0017_T_004-0412a05.h.4}
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6n0017_T_005-0427b02.h.5, level: 2, head_text: 論第一卷本文抄三目次}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6n0017_T_005-0427b02.h.5}
+metadata:
+  title: 成唯識論本文抄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6n0017.xml
+hash: sha256:a689d6ca88aaf627758a020dc9576ca0516e86e63ee9647074807715ccbf303f

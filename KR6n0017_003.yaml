@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6n0017/t/v1/juan/3
+seq: 3
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 論第一卷本文抄二目次種姓義段然實亦有衆生界增減法華一乘了義歟勝鬘經所説一乘真説歟莊嚴論種姓品可説五種姓耶大悲闡提瑜伽論中可説斷善者耶涅槃據理性無性真理五難六答若有無漏無餘回心攝論十義根未熟故楞伽聲聞定姓比量第七常沒雖復發心無性比量
+  hash: sha256:29f529a95cb2b9a925457f21020f4b76750d7188d39ab755b7d89873006d1c1d
+  markers:
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6n0017_T_002-0403b10.h.2}
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6n0017_T_003-0411c10.h.3, level: 2, head_text: 論第一卷本文抄二目次}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6n0017_T_003-0411c10.h.3}
+metadata:
+  title: 成唯識論本文抄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6n0017.xml
+hash: sha256:9085ffd46de2338476c7f25f2e97e8c795c4bf6ca2ee999afac12cbf24606d13

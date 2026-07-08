@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6n0017/t/v1/juan/79
+seq: 79
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 論第九卷本文抄四十目次加行位義説三惠觀能取無魏梁隋唐墮頂菩薩尋思位極印順定少物體二乘非安立依諸靜慮見道段然五十五勝應加勝進與前各一不爾不能初麁觀事第二現觀自性放法所緣亦非依主真全後一分修道段有義轉依便證得轉依四地以前可有真俗合觀義耶十勝行段三種般若中以何名第三般若耶定學唯無漏直往迂回十重障段二身見等微細隨眠佛果障
+  hash: sha256:7c54cb27ce056bd62131c2142014e457e67b59b1b0d5984de5be3e04c18c5dd8
+  markers:
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6n0017_T_078-0725a04.h.78}
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6n0017_T_079-0734c02.h.79, level: 2, head_text: 論第九卷本文抄四十目次}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6n0017_T_079-0734c02.h.79}
+metadata:
+  title: 成唯識論本文抄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6n0017.xml
+hash: sha256:a6557cb9116b6de05e5f68985d7d8114a7f677eecd25a7a396959747556b68fa

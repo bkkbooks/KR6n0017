@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6n0017/t/v1/juan/63
+seq: 63
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 論第七卷本文抄三十二目次等無間緣段末中陰經大小經不説彼五淨居有發心類歟今第二會而厭麁身等事漸悟悲增鄰彼勝心非業異熟起非離故前師解好多唯善性有學變易依地雖知趣疾
+  hash: sha256:11b4088b1b1e6ca3aeb12182ee3aba647c67112e5e5bf3c334df9ababb4e4ec5
+  markers:
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6n0017_T_062-0660b21.h.62}
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6n0017_T_063-0669b11.h.63, level: 2, head_text: 論第七卷本文抄三十二目次}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6n0017_T_063-0669b11.h.63}
+metadata:
+  title: 成唯識論本文抄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6n0017.xml
+hash: sha256:5e3a4e7c2cbe04cf5398d7ddc20663c30a64753a699d6887a7c0cb5f64b4ba33

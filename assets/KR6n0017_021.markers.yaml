@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR6n0017/bkk/v1/markers/21
+seq: 21
+markers:
+  front: []
+  body:
+  - {type: line-break, offset: 0, content: '', id: T_0495b15}
+  - {type: line-break, offset: 0, content: '', id: T_0495b16}
+  - {type: paragraph-break, offset: 0, content: '', id: KR6n0017_T_020-0488b24.p.20_end, role: close}
+  - {type: line-break, offset: 0, content: '', id: T_0495b17}
+  - {type: paragraph-break, offset: 11, content: '', id: KR6n0017_T_021-0495b18.p.21, role: open}
+  - {type: 'tls:seg', offset: 11, content: '', id: KR6n0017_T_021-0495b18.s1}
+  - {type: line-break, offset: 11, content: '', id: T_0495b18}
+  - {type: line-break, offset: 11, content: '', id: T_0495b19}
+  - {type: indent, offset: 11, content: 　, id: ''}
+  - {type: indent, offset: 11, content: 　, id: ''}
+  - {type: line-break, offset: 15, content: '', id: T_0495b20}
+  - {type: line-break, offset: 19, content: '', id: T_0495b21}
+  - {type: line-break, offset: 23, content: '', id: T_0495b22}
+  - {type: line-break, offset: 27, content: '', id: T_0495b23}
+  - {type: indent, offset: 27, content: 　, id: ''}
+  - {type: indent, offset: 27, content: 　, id: ''}
+  - {type: line-break, offset: 30, content: '', id: T_0495b24}
+  - {type: line-break, offset: 34, content: '', id: T_0495b25}
+  - {type: line-break, offset: 38, content: '', id: T_0495b26}
+  - {type: line-break, offset: 42, content: '', id: T_0495b27}
+  - {type: line-break, offset: 46, content: '', id: T_0495b28}
+  - {type: line-break, offset: 54, content: '', id: T_0495b29}
+  - {type: page-break, offset: 58, content: '', id: KR6n0017_T_021-0495c01}
+  - {type: line-break, offset: 58, content: '', id: T_0495c01}
+  - {type: line-break, offset: 63, content: '', id: T_0495c02}
+  - {type: line-break, offset: 67, content: '', id: T_0495c03}
+  - {type: line-break, offset: 71, content: '', id: T_0495c04}
+  - {type: line-break, offset: 75, content: '', id: T_0495c05}
+  - {type: indent, offset: 75, content: 　, id: ''}
+  - {type: indent, offset: 75, content: 　, id: ''}
+  - {type: line-break, offset: 78, content: '', id: T_0495c06}
+  - {type: substitution, offset: 78, original: 縁, replacement: 緣, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19870}}
+  - {type: line-break, offset: 82, content: '', id: T_0495c07}
+  back: []
+hash: sha256:ee629d976288f80097a60af1e1754d62d6e80d30962edf5c2d937e758ccb56d8

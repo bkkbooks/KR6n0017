@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6n0017/t/v1/juan/61
+seq: 61
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 論第七卷本文抄三十一目次四緣義段因緣段遠望當現此生等流五趣名言種子已成無果等過等無間緣段本頓悟菩薩生下三禪受變易歟不異前受或三地菩薩復有清淨世界處處不定大自在宮攝色究竟歟初往自在宮淨穢頓悟自在宮界繫
+  hash: sha256:cfd91a59594920e4c96b1ba743b9a592766826f4fcfe17dab7fd96055ac3cdae
+  markers:
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6n0017_T_060-0649b09.h.60}
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6n0017_T_061-0660b02.h.61, level: 2, head_text: 論第七卷本文抄三十一目次}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6n0017_T_061-0660b02.h.61}
+metadata:
+  title: 成唯識論本文抄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6n0017.xml
+hash: sha256:caec8f016a067990ea73bb40b1169cbea6cc9c0325493d1c46b47800d06e1b12

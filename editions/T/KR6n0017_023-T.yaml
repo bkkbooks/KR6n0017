@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6n0017/t/v1/juan/23
+seq: 23
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 論第三卷本文抄十二目次心所相應了別行相極相隣近總別二相叙經部義今取界身觸別有體驚覺用二方不異定故且約新起性單令作受倶門雖境違順眞報主三性門勝義無記且依如立心所相例門今加斷捨因果譬喩門有半作用觀現在法
+  hash: sha256:b22e8281ea4a3e94d830f586d4e43e421981f78e07eb6e2d366c074455e04d34
+  markers:
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6n0017_T_022-0495c10.h.22}
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6n0017_T_023-0502c07.h.23, level: 2, head_text: 論第三卷本文抄十二目次}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6n0017_T_023-0502c07.h.23}
+metadata:
+  title: 成唯識論本文抄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6n0017.xml
+hash: sha256:067c5de5eead46be4c972ee25437e77c6cac295a3431a1bae1bbbf180d45c687

@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6n0017/t/v1/juan/37
+seq: 37
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 論第五卷本文抄十九目次第二能變受倶門初定出憂非滅現纒則金剛心縁未來生現行爲境顯第二能變起滅分位門藏名據縛第七品數安惠佛果五識出世末那倶有依中所立宗因
+  hash: sha256:668f1a321b16a0c2fd1705d28a9eb48702380e0c138925c7dce3f6dc1bcabcec
+  markers:
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6n0017_T_036-0556a25.h.36}
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6n0017_T_037-0564c02.h.37, level: 2, head_text: 論第五卷本文抄十九目次}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6n0017_T_037-0564c02.h.37}
+metadata:
+  title: 成唯識論本文抄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6n0017.xml
+hash: sha256:7f8a6c3f8a67a078153160c762dc2101b69b6845098333c9d20f5d9bbd88995e

@@ -1,0 +1,33 @@
+canonical_identifier: bkk:krp/KR6n0017/bkk/v1/markers/57
+seq: 57
+markers:
+  front: []
+  body:
+  - {type: line-break, offset: 0, content: '', id: T_0640c18}
+  - {type: line-break, offset: 0, content: '', id: T_0640c19}
+  - {type: paragraph-break, offset: 0, content: '', id: KR6n0017_T_056-0635b20.p.56_end, role: close}
+  - {type: line-break, offset: 0, content: '', id: T_0640c20}
+  - {type: paragraph-break, offset: 12, content: '', id: KR6n0017_T_057-0640c21.p.57, role: open}
+  - {type: 'tls:seg', offset: 12, content: '', id: KR6n0017_T_057-0640c21.s1}
+  - {type: line-break, offset: 12, content: '', id: T_0640c21}
+  - {type: line-break, offset: 12, content: '', id: T_0640c22}
+  - {type: indent, offset: 12, content: 　, id: ''}
+  - {type: indent, offset: 12, content: 　, id: ''}
+  - {type: line-break, offset: 15, content: '', id: T_0640c23}
+  - {type: line-break, offset: 19, content: '', id: T_0640c24}
+  - {type: line-break, offset: 23, content: '', id: T_0640c25}
+  - {type: line-break, offset: 27, content: '', id: T_0640c26}
+  - {type: line-break, offset: 31, content: '', id: T_0640c27}
+  - {type: line-break, offset: 34, content: '', id: T_0640c28}
+  - {type: substitution, offset: 36, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19875}}
+  - {type: line-break, offset: 38, content: '', id: T_0640c29}
+  - {type: substitution, offset: 41, original: 脱, replacement: 脫, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19795}}
+  - {type: page-break, offset: 51, content: '', id: KR6n0017_T_057-0641a01}
+  - {type: line-break, offset: 51, content: '', id: T_0641a01}
+  - {type: line-break, offset: 55, content: '', id: T_0641a02}
+  - {type: line-break, offset: 59, content: '', id: T_0641a03}
+  - {type: line-break, offset: 65, content: '', id: T_0641a04}
+  - {type: punctuation, offset: 73, content: 。, id: ''}
+  - {type: 'tls:seg', offset: 73, content: '', id: KR6n0017_T_057-0640c21.s2}
+  back: []
+hash: sha256:c7736e8010dc6bef8207a6ba7745871b63555f640aa93a8ad7b375aa8f8792b8

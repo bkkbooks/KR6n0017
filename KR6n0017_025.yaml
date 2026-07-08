@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6n0017/t/v1/juan/25
+seq: 25
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 論第三卷本文抄十三目次斷捨門勸為創入恆俱合緣智惠一倍雖依生空地上超劫能一行中衆名段分別事識所知依證文合成四釋多依天住故後亦不重
+  hash: sha256:4358aaa462bd310d2b6a1fefdd43e999e1ed9e8d6bf553894a337321e9b7310b
+  markers:
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6n0017_T_024-0503a04.h.24}
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6n0017_T_025-0512a02.h.25, level: 2, head_text: 論第三卷本文抄十三目次}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6n0017_T_025-0512a02.h.25}
+metadata:
+  title: 成唯識論本文抄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6n0017.xml
+hash: sha256:6b5b8f5aa88b63aa18807ba63c169e0948f35dbae1addca32f52d9bd9455878d

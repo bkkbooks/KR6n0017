@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6n0017/t/v1/juan/29
+seq: 29
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 論第三卷本文抄十五目次持種證之所集起又心相續應無後蘊清辨比量彼特違害依似比量何獨偏破趣生證諸阿素羅諸生得善五趣惑業順定異因據五識説生死證次難陀等依染行故互為緣證不依瑜伽齊識退還既知從前
+  hash: sha256:ba98ce8a71ea34fdd2458b5a40d553db0f4c0f226029f55af21f66cd8041742c
+  markers:
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6n0017_T_028-0519b24.h.28}
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6n0017_T_029-0527a18.h.29, level: 2, head_text: 論第三卷本文抄十五目次}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6n0017_T_029-0527a18.h.29}
+metadata:
+  title: 成唯識論本文抄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6n0017.xml
+hash: sha256:40e8874bb91f5cd5602bf38ee8330a9d684310244df1d5cf6949ce5587caed81

@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6n0017/t/v1/juan/11
+seq: 11
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 論第一卷本文抄六目次數論段變易非本勝論段徳句重性六句皆實勝論我宗有性定離實句有別自性量聲顯論内外諸聲破餘乘段香味假實自具大造眼等五根有變異自性等流歟勝定果色有變異等流歟西明定果色和合於五識表無表段正量部刹那滅有義定道二戒體佛果別解脱戒曾得歟意業無表不相應段或餘實法量四種輪王不定性異生性命根所屬厭色齊心難
+  hash: sha256:a724251dbaffc32c60e088349f2136bc8151934a697c60193ccf499896991edb
+  markers:
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6n0017_T_010-0442c23.h.10}
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6n0017_T_011-0453a22.h.11, level: 2, head_text: 論第一卷本文抄六目次}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6n0017_T_011-0453a22.h.11}
+metadata:
+  title: 成唯識論本文抄
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6n0017.xml
+hash: sha256:4e5b6594017073b10d4e64ec520eb779ff6792ccd1a7f4812f48bacbeecd6de4
